@@ -1,0 +1,27 @@
+## Visual Studio / C# .gitignore
+.vs/
+[Bb]in/
+[Oo]bj/
+[Tt]emp/
+[Ll]og/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.dbmdl
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
